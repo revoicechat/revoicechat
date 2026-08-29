@@ -2,4 +2,4 @@ include:
   - path: ./core-server/docker-compose.yml
   - path: ./media-server/docker-compose.yml
   - path: ./web-client/docker-compose.yml
-  - path: ./nginx/docker-compose.yml
+  - path: ./nginx/docker/docker-compose.yml
