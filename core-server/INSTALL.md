@@ -2,12 +2,8 @@
 
 ## Install Java 25
 
-```sh
-wget https://download.oracle.com/java/25/latest/jdk-25_linux-x64_bin.deb
-```
-
 ```sh 
-sudo apt install ./jdk-25_linux-x64_bin.deb
+sudo apt install openjdk-25-jdk -y
 ```
 
 ```sh
