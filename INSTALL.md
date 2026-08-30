@@ -69,7 +69,7 @@ Assuming you are using `revoicechat.yourdomain.me` , here is the table of routes
 
 Destination | IP | Port
 ---|---|---
-revoicechat.yourdomain.me/* | IP of WebClient | 80
+revoicechat.yourdomain.me/* | IP of WebClient | 81
 revoicechat.yourdomain.me/api | IP of CoreServer | 8080
 revoicechat.yourdomain.me/media | IP of MediaServer | 88
 
@@ -81,7 +81,7 @@ Add a new proxy host with the following :
 - Domain names : `revoicechat.yourdomain.me`
 - Scheme : `http`
 - Forward Hostname / IP : `IP of WebClient`
-- Forward Port : `80`
+- Forward Port : `81`
 - Websockets support : `enable`
 
 #### Custom locations
