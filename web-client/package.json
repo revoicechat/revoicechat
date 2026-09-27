@@ -14,7 +14,7 @@
     "tauri:android:build:release": "tauri android build --release"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.9.2",
+    "@tauri-apps/cli": "^2.12.0",
     "@vitest/coverage-v8": "^4.0.15",
     "@vitest/ui": "^4.0.15",
     "jsdom": "^25.0.1",
