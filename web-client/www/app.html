@@ -27,7 +27,10 @@
                     </button>
                 </div>
             </div>
-            <div class="instances scrollbar" id="instances"></div>
+            <div class="server-menu-bar">
+              <div class="instances scrollbar" id="instances"></div>
+              <div class="instances" id="admin-parameters"></div>
+            </div>
         </div>
 
         <!-- Private Container -->
@@ -54,7 +57,7 @@
                     <button class="mobile-btn toggleSidebar" id="privateToggleSidebar"><revoice-icon-menu-burger></revoice-icon-menu-burger></button>
                     <div style="display: flex; column-gap: 0.5rem">
                         <div class="relative">
-                            <img src="" id="private-room-icon" class="icon hidden">
+                            <img src="" id="private-room-icon" alt="private-room-icon" class="icon hidden">
                         </div>
                         <h3 class="room-name" id="private-room-name"></h3>
                     </div>
@@ -95,12 +98,9 @@
             <!-- Sidebar server -->
             <div class="sidebar togglable server">
                 <!-- Server info -->
-                <div class="header">
+                <div class="header server-header" id="server-setting-open">
                     <img id="server-picture" src="src/img/favicon.png" alt="Server profile" />
                     <h2 id="server-name">[SERVER-NAME]</h2>
-                    <div class="pull-right">
-                        <button id="server-setting-open"><revoice-icon-cog-6></revoice-icon-cog-6></button>
-                    </div>
                 </div>
 
                 <!-- Room List -->
@@ -391,10 +391,6 @@
                     <button class="sub-category" id="user-setting-close">
                         <revoice-icon-circle-x></revoice-icon-circle-x> <span data-i18n="common.exit">Exit</span>
                     </button>
-                    <!-- Logout -->
-                    <button class="sub-category red background-darkred" id="user-setting-tab-logout">
-                        <revoice-icon-logout></revoice-icon-logout> <span data-i18n="user.logout">Logout</span>
-                    </button>
                 </div>
             </div>
         </div>
@@ -491,7 +487,8 @@
                 <div class="hidden" id="user-setting-content-appearance">
                     <!-- Language -->
                     <div id="user-setting-content-language">
-                        <h1 data-i18n="user.language">Language</h1>
+                        <label for="setting-language-selection" data-i18n="user.language"
+                               style="font-size: 1.25rem; font-weight: 800;">Language</label>
                         <form id="setting-language-form" class="theme-form">
                             <select id="setting-language-selection"></select>
                         </form>
@@ -505,7 +502,8 @@
                     <br />
                     <!-- Messages -->
                     <div id="user-setting-content-message">
-                        <h1 data-i18n="user.message">Messages</h1>
+                        <label for="setting-message-selection" data-i18n="user.message"
+                               style="font-size: 1.25rem; font-weight: 800;">Messages</label>
                         <form id="setting-message-form" class="theme-form">
                             <select id="setting-message-selection"></select>
                         </form>
@@ -602,7 +600,7 @@
                         </div>
                         <form class="voice-settings">
                             <input type="range" id="output-voice-volume" min="0" max="1" step="0.01">
-                            <label for="input-volume" data-i18n-value="0" id="output-voice-label">[VOICE]</label>
+                            <label for="output-voice-volume" data-i18n-value="0" id="output-voice-label">[VOICE]</label>
                         </form>
                     </div>
                     <br/>
@@ -622,7 +620,7 @@
                         </div>
                         <form class="voice-settings">
                             <input type="range" id="output-notification-volume" min="0" max="1" step="0.01">
-                            <label for="input-volume" data-i18n-value="0" id="output-notification-label">[NOTIFICATION]</label>
+                            <label for="output-notification-volume" data-i18n-value="0" id="output-notification-label">[NOTIFICATION]</label>
                         </form>
                     </div>
                     <br/>
@@ -642,7 +640,7 @@
                         </div>
                         <form class="voice-settings">
                             <input type="range" id="output-stream-volume" min="0" max="1" step="0.01">
-                            <label for="input-volume" data-i18n-value="0" id="output-stream-label">[STREAM]</label>
+                            <label for="output-stream-volume" data-i18n-value="0" id="output-stream-label">[STREAM]</label>
                         </form>
                     </div>
                 </div>
@@ -745,13 +743,19 @@
             </span>
             <revoice-icon-chevron></revoice-icon-chevron>
         </button>
-
         <hr class="light-border">
-        
         <button class="user-parameters-button" id="user-setting-open">
             <span class="user-parameters-button-title">
                 <revoice-icon-cog-6></revoice-icon-cog-6>
                 <span data-i18n="user.settings">User settings</span>
+            </span>
+        </button>
+        <hr class="light-border">
+        <!-- Logout -->
+        <button class="user-parameters-button red" id="user-setting-tab-logout">
+            <span class="user-parameters-button-title">
+                <revoice-icon-logout></revoice-icon-logout>
+                <span data-i18n="user.logout">Logout</span>
             </span>
         </button>
     </div>
